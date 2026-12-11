@@ -225,7 +225,7 @@ function get_form() {
 	}
 	// clean-up values
 	foreach ($this->list as $k => $v) {
-		if (in_array($k,$_POST)) {
+		if (array_key_exists($k,$_POST)) {
 			$$k = $this->dequote(
 				strip_tags(trim($_POST[$k])));
 			$_POST[$k] = $$k;
@@ -277,7 +277,7 @@ foreach ($this->list as $k => $v) {
 			.$msg)."\n";
 	} else {
 		$kk = "";
-		if (in_array($k,$_POST)) {
+		if (array_key_exists($k,$_POST)) {
 			$kk = $_POST[$k];
 		}
 		print row(cell($label,"class=\"h_form\"")."\n	".
