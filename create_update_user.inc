@@ -68,6 +68,7 @@ function __construct($type) {
 		"label"	=> "Email - Admin",
 		"check"	=> "validate_email",
 		"maxlen"=> 100,
+		"crypt"	=> false,
 		"msg"	=> ""),
 	"challenge"	=> array(
 		"label"	=> "Challenge Prompt",
